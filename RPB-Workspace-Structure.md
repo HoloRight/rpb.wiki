@@ -4,7 +4,7 @@
 Root Dir
 ㄴ gen - chat image metadata & images
    ㄴ <image_id>.png - chat image
-   ㄴ <image_id>.png.json - metadata of the chat image
+   ㄴ <image_id>.png.json - metadata of the chat image (**REQUIRED**)
    ㄴ ...
 
 ㄴ gen_cmd - custom model data files
