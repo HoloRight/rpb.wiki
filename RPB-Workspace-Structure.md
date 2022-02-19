@@ -13,6 +13,8 @@ Root Dir
 
 ㄴ gen_texture - contents of this directory will copy into /assets/<namespace in rpb.json>/textures/
 
+ㄴ res - the build result. it includes font mapping file.
+
 ㄴ rpb.json - rpb configuration for the workspace directory
 ```
 
