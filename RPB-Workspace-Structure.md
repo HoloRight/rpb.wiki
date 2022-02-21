@@ -13,6 +13,10 @@ Root Dir
 
 ㄴ gen_texture - contents of this directory will copy into /assets/<namespace in rpb.json>/textures/
 
+ㄴ gen_sound - sound files
+   ㄴ <sound_name>.ogg
+   ㄴ <sound_name>.ogg.json - sound metadata
+
 ㄴ res - the build result. it includes font mapping file.
 
 ㄴ rpb.json - rpb configuration for the workspace directory
@@ -42,5 +46,25 @@ namespace - pack namespace, if rpb.json not exists, defaults to "holoright"
 ```json
 {
     "namespace": "holoright"
+}
+```
+
+## Sound metadata example
+
+```json
+{
+    "category": "ambient"
+}
+```
+
+```json
+{
+    "category": "master"
+}
+```
+
+```json
+{
+    "category": "music"
 }
 ```
