@@ -4,11 +4,11 @@ When rpb built, create fontmap.json that places on res/fontmap.json.
 
 ## Why?
 
-When RPB create a font resource pack, the bitmap font character selected randomly. So you need to change bitmap font character on your plugin when a resource-pack built.\
+When RPB create a font resource pack, the bitmap font character selected randomly. So you need to change bitmap font character on your plugin when a resource-pack rebuilt.
 
 So, RPB provides a human-readable font mapping file with key, value.
 
-key is chatimage ID. value is the randomly generated font character.
+ChatImage's id will be key, the font bitmap character will be value.
 
 ## Example
 chatimage ID: ui_npm
